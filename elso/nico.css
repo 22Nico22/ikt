@@ -1,0 +1,58 @@
+main{
+    background-image: url(kepek/background.jfif);
+    display: grid;
+    grid-template-columns: 200px 1fr;
+    grid-template-areas: 
+    "h h"
+    "ar as"
+    "ar as";
+    margin: auto;
+    padding: 30px;
+}
+header{
+    margin: auto;
+    display: grid;
+    grid-template-columns: 1fr;
+    background-color: aqua;
+    color: white;
+    grid-area: h;
+}
+nav{
+    background-color: aquamarine;
+    padding: 10px;
+}
+
+article img{
+    max-width: 200px;
+    max-height: 100px;
+}
+a{
+    text-decoration: none;
+    color: white;
+}
+article{
+    grid-area: ar;
+    background-color: white;
+    margin: 10px;
+}
+aside{
+    grid-area: as;
+    background-color: white;
+    margin: 10px;
+    padding: 25px;
+}
+
+aside img{
+    height: 300px;
+    width: 1500px;
+    border-radius: 20px;
+}
+p{
+    font-size: 16px;
+    font-weight: bold;
+}
+
+article h3{
+    background-color: rgba(220, 220, 220, 0.644);
+
+}
